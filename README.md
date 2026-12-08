@@ -16,7 +16,7 @@
 </p>
 
 
-### 🐍 The Contribution Eater Snake!
+### 🐍 The Snake Ate My Contributions!
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elitecodexer/elitecodexer/output/github-contribution-grid-snake-dark.svg" />
