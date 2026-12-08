@@ -1,7 +1,7 @@
-<h3 align="center">一个苦逼</h3>
+<h3 align="center">A professional shell popper</h3>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=dingtaiqi&color=brightgreen&style=flat-square" alt="访客计数器" />
+  <img src="https://komarev.com/ghpvc/?username=elitecodexer&color=brightgreen&style=flat-square" alt="Visitor Count" />
 </p>
 
 <p align="center">
@@ -12,14 +12,14 @@
 
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dingtaiqi&theme=merko&hide_border=true&background=0d1117" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=elitecodexer&theme=merko&hide_border=true&background=0d1117" />
 </p>
 
 
-### 🐍 贪吃蛇吃掉我的贡献
+### 🐍 The Contribution Eater Snake!
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dingtaiqi/dingtaiqi/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dingtaiqi/dingtaiqi/output/github-contribution-grid-snake.svg" />
-  <img alt="贪吃蛇动画" src="https://raw.githubusercontent.com/dingtaiqi/dingtaiqi/output/github-contribution-grid-snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/elitecodexer/elitecodexer/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/elitecodexer/elitecodexer/output/github-contribution-grid-snake.svg" />
+  <img alt="贪吃蛇动画" src="https://raw.githubusercontent.com/elitecodexer/elitecodexer/output/github-contribution-grid-snake.svg" />
 </picture>
